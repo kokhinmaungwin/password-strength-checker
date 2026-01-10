@@ -14,7 +14,7 @@ A simple and ethical password strength checker.
 
 ## Usage
 ```bash
-python password_strength_checker.py <password> [--show] [--suggest] [--json]
+python source.py <password> [--show] [--suggest] [--json]
 ```
 
 ---
@@ -30,22 +30,22 @@ python password_strength_checker.py <password> [--show] [--suggest] [--json]
 
 - Basic check
 ```bash
-python password_strength_checker.py hello123
+python source.py hello123
 ```
 
 - Rule breakdown
 ```bash
-python password_strength_checker.py hello123 --show
+python source.py hello123 --show
 ```
 
 - Suggest strong password
 ```bash
-python password_strength_checker.py hello123 --suggest
+python source.py hello123 --suggest
 ```
 
 - JSON output
 ```bash
-python password_strength_checker.py hello123 --json
+python source.py hello123 --json
 ```
 
 ---
